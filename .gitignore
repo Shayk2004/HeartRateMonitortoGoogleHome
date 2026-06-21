@@ -1,0 +1,13 @@
+env/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+.env
+.env.local
+.env.*.local
+
+*.pem
+*.key
+*.crt
